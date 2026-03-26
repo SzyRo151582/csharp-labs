@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\bin\Debug\net10.0\Pesel.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\bin\Debug\net10.0\Pesel.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\bin\Debug\net10.0\Pesel.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\bin\Debug\net10.0\Pesel.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\bin\Debug\net10.0\Pesel.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\refint\Pesel.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\Pesel.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Pesel\obj\Debug\net10.0\ref\Pesel.dll

@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\bin\Debug\net10.0\ReadWrite.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\bin\Debug\net10.0\ReadWrite.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\bin\Debug\net10.0\ReadWrite.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\bin\Debug\net10.0\ReadWrite.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\bin\Debug\net10.0\ReadWrite.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\refint\ReadWrite.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ReadWrite.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\ReadWrite\obj\Debug\net10.0\ref\ReadWrite.dll

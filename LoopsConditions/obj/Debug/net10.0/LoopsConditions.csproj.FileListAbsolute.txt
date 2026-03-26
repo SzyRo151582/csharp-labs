@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\bin\Debug\net10.0\LoopsConditions.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\bin\Debug\net10.0\LoopsConditions.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\bin\Debug\net10.0\LoopsConditions.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\bin\Debug\net10.0\LoopsConditions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\bin\Debug\net10.0\LoopsConditions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\refint\LoopsConditions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\LoopsConditions.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\LoopsConditions\obj\Debug\net10.0\ref\LoopsConditions.dll

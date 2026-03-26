@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\bin\Debug\net10.0\Convertions.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\bin\Debug\net10.0\Convertions.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\bin\Debug\net10.0\Convertions.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\bin\Debug\net10.0\Convertions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\bin\Debug\net10.0\Convertions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\refint\Convertions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\Convertions.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Convertions\obj\Debug\net10.0\ref\Convertions.dll

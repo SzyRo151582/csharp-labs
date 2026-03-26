@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\bin\Debug\net10.0\Functions.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\bin\Debug\net10.0\Functions.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\bin\Debug\net10.0\Functions.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\bin\Debug\net10.0\Functions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\bin\Debug\net10.0\Functions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\refint\Functions.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\Functions.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\Basics\Functions\obj\Debug\net10.0\ref\Functions.dll

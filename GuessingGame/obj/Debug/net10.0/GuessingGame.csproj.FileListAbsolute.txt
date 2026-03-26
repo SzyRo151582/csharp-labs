@@ -1,0 +1,15 @@
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\bin\Debug\net10.0\GuessingGame.exe
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\bin\Debug\net10.0\GuessingGame.deps.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\bin\Debug\net10.0\GuessingGame.runtimeconfig.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\bin\Debug\net10.0\GuessingGame.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\bin\Debug\net10.0\GuessingGame.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.AssemblyInfoInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.AssemblyInfo.cs
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.csproj.CoreCompileInputs.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.sourcelink.json
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\refint\GuessingGame.dll
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.pdb
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\GuessingGame.genruntimeconfig.cache
+C:\Users\Stjudent\Desktop\roda-szymon\C# Labolatories\GuessingGame\obj\Debug\net10.0\ref\GuessingGame.dll
